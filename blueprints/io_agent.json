@@ -1,0 +1,5 @@
+{
+  "name": "Agent 2",
+  "description": "Handles Input/Output operations",
+  "tools": ["read", "write"]
+}

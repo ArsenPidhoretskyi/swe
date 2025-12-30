@@ -1,0 +1,5 @@
+{
+  "name": "Agent 1",
+  "description": "Handles Arithmetic operations",
+  "tools": ["+", "-", "*", "/"]
+}
